@@ -11,7 +11,7 @@ public class PaginaPrincipal {
             .locatedBy("//div[@id='loginPanel']//a[normalize-space()='Register']");
 
     public static final Target TITULO = Target.the("título de la página")
-            .locatedBy("//div[@id='rightPanel']//h1[@class='title']");
+            .locatedBy("(//h1)[1]");
 
     private PaginaPrincipal() {
     }
